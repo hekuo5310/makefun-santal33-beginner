@@ -1,5 +1,5 @@
 // Thirty Grams, Kitchen Table — submission for u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce.
-// A beginner 30 g batch: grams per note, 15% dilution, patch test included.
+// A beginner-friendly 30 g batch: grams per note, 15% dilution, patch test included.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
